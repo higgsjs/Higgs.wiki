@@ -8,4 +8,6 @@ TODO: link to source files in /stdlib, link to MDN page
 
 # Custom Libraries
 
+These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('libname')` syntax
+
 TODO: link to source and wiki page describing each library (when available)
