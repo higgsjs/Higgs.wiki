@@ -4,7 +4,7 @@ This is a list of JavaScript libraries that are included in the Higgs repository
 
 These libraries are part of the JavaScript standard and are automatically accessible in Higgs, you do not need to import them. Loading of these libraries can be disabled by starting Higgs with the `--nostdlib` option.
 
-_TODO: link to source files in /stdlib, link to MDN page_
+_TODO: link to relevant MDN pages_
 
 * [stdlib/array](https://github.com/maximecb/Higgs/blob/master/source/stdlib/array.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))
 * [stdlib/boolean](https://github.com/maximecb/Higgs/blob/master/source/stdlib/boolean.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
