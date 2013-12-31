@@ -7,7 +7,7 @@ These libraries are part of the JavaScript standard and are automatically access
 _TODO: link to source files in /stdlib, link to MDN page_
 
 * [stdlib/array](https://github.com/maximecb/Higgs/blob/master/source/stdlib/array.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))
-* stdlib/boolean
+* stdlib/boolean ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
 * stdlib/date
 * stdlib/error
 * stdlib/function
