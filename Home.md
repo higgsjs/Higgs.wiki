@@ -2,7 +2,7 @@ Welcome to the Higgs wiki!
 
 ### Higgs
 
-An interpreter and JIT compiler for JavaScript targetting x86-64 platforms.
+A JIT compiler for JavaScript targetting x86-64 platforms.
 
 **See also:**
  - Info Page:  http://pointersgonewild.wordpress.com/higgs/
