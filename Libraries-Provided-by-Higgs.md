@@ -1,13 +1,33 @@
-This is a list of JavaScript libraries that ship with Higgs.
+This is a list of JavaScript libraries that are included in the Higgs repository and the default Higgs installation.
 
 # Standard Libraries
 
 These libraries are part of the JavaScript standard and are automatically accessible in Higgs, you do not need to import them. Loading of these libraries can be disabled by starting Higgs with the `--nostdlib` option.
 
-TODO: link to source files in /stdlib, link to MDN page
+_TODO: link to source files in /stdlib, link to MDN page_
+
+* [array](https://github.com/maximecb/Higgs/blob/master/source/stdlib/array.js)
+* boolean
+* date
+* error
+* function
+* global
+* json
+* map
+* number
+* object
+* regexp
+* string
+* math
 
 # Custom Libraries
 
-These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('libname')` syntax.
+Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('libname')` syntax.
 
-TODO: link to source and wiki page describing each library (when available)
+_TODO: link to source and wiki page describing each library (when available)_
+
+* console
+* csv
+* ffi
+* stdio
+* stdlib
