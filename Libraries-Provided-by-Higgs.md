@@ -8,17 +8,17 @@ _TODO: link to source files in /stdlib, link to MDN page_
 
 * [stdlib/array](https://github.com/maximecb/Higgs/blob/master/source/stdlib/array.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))
 * stdlib/boolean ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-* stdlib/date
-* stdlib/error
-* stdlib/function
-* stdlib/global
-* stdlib/json
-* stdlib/map
-* stdlib/number
-* stdlib/object
-* stdlib/regexp
-* stdlib/string
-* stdlib/math
+* [stdlib/date](https://github.com/maximecb/Higgs/blob/master/source/stdlib/date.js)
+* [stdlib/error]](https://github.com/maximecb/Higgs/blob/master/source/stdlib/error.js)
+* [stdlib/function]](https://github.com/maximecb/Higgs/blob/master/source/stdlib/function.js)
+* [stdlib/global](https://github.com/maximecb/Higgs/blob/master/source/stdlib/global.js)
+* [stdlib/json](https://github.com/maximecb/Higgs/blob/master/source/stdlib/json.js)
+* [stdlib/map]](https://github.com/maximecb/Higgs/blob/master/source/stdlib/map.js)
+* [stdlib/math](https://github.com/maximecb/Higgs/blob/master/source/stdlib/math.js)
+* [stdlib/number](https://github.com/maximecb/Higgs/blob/master/source/stdlib/number.js)
+* [stdlib/object](https://github.com/maximecb/Higgs/blob/master/source/stdlib/object.js)
+* [stdlib/regexp](https://github.com/maximecb/Higgs/blob/master/source/stdlib/regex[.js)
+* [stdlib/string](https://github.com/maximecb/Higgs/blob/master/source/stdlib/string.js)
 
 # Custom Libraries
 
