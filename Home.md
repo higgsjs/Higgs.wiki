@@ -8,6 +8,7 @@ A JIT compiler for JavaScript targetting x86-64 platforms.
  - [Quickstart](https://github.com/maximecb/Higgs/wiki/Quickstart)
  - [Libraries](https://github.com/maximecb/Higgs/wiki/Libraries-Provided-by-Higgs)
  - [How to Contribute](https://github.com/maximecb/Higgs/wiki/How-to-Contribute)
+ - [Reporting Bugs](https://github.com/maximecb/Higgs/wiki/How-to-Contribute#reporting-and-fixing-bugs)
  - [Open issues](https://github.com/maximecb/Higgs/issues?state=open)
 
 **See also:**
