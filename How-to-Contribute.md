@@ -1,7 +1,11 @@
-Install Higgs. See the [README](https://github.com/maximecb/Higgs/blob/master/README.md) file for installation instructions.
+To begin with, you should install Higgs. See the [README](https://github.com/maximecb/Higgs/blob/master/README.md) file for installation instructions.
 
-Take a look at the [open issues](https://github.com/maximecb/Higgs/issues?state=open) to see if there's a task you might be able to complete. If more information is needed on the nature of an open issue, please post questions on the issues page.
+# Reporting and Fixing Bugs
 
-If you've found a bug in Higgs, either [open a new issue](https://github.com/maximecb/Higgs/issues/new) and tag it with the "bug" tag, or write a regression test (a failing test exposing the bug) and send us a pull request. Try to fit the entire test in one JS file, and try to come up with the smallest possible test that exposes the bug.
+If you've found a bug in Higgs, either [open a new issue](https://github.com/maximecb/Higgs/issues/new) and tag it with the "bug" tag, or write a regression test (a failing test exposing the bug) and send us a pull request containing the failing test. Try to fit the entire test in one JS file, and try to come up with the smallest possible test that exposes the bug. You may take a stab at trying to fix the bug yourself if you feel inclined to do so. If you think you've found the probable cause, explain your findings in the issue page.
 
-Once you've got a fix or regression test, send us a pull request.
+# Contributing New Features
+
+If you want to contribute features to Higgs, take a look at the [open issues](https://github.com/maximecb/Higgs/issues?state=open) to see if there's a task you might be able to complete or help complete. If more information is needed on the nature of an open issue, please post questions on the page specific to that issues. We'll gladly provide all the details we can.
+
+Ideally, before you begin work on a new feature for Higgs, you should signify your interest, either by contacting us directly or simply by posting on the issues page. This is to ensure that there aren't multiple people working on fixing the same issue. Once your new contribution is ready, send us a pull request.
