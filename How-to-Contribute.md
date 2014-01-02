@@ -1,4 +1,4 @@
-To begin with, you should install Higgs. See the [README](https://github.com/maximecb/Higgs/blob/master/README.md) file for installation instructions.
+To begin with, you should install Higgs. See the [README](https://github.com/maximecb/Higgs/blob/master/README.md) file for installation instructions. Simply trying Higgs and giving us your feedback about what you like, and especially what you dislike, is useful and appreciated.
 
 # Reporting and Fixing Bugs
 
