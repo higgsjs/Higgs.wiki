@@ -1,3 +1,5 @@
+# JavaScript Support
+
 JavaScript features supported by Higgs include:
 
 * Objects and methods
@@ -18,7 +20,10 @@ JavaScript features supported by Higgs include:
 * UTF-16 strings and string operations
 * Integer and floating-point arithmetic
 
+# Language Extensions
+
 Higgs also supports some custom extensions to JavaScript:
 
 * Low-level arithmetic and pointer manipulation primitives
 * A simple module system based on RequireJS 1.0
+* A Foreign Function Interface (FFI) library
