@@ -8,7 +8,7 @@ JavaScript features supported by Higgs include:
 * Dynamically resizeable arrays
 * Closures
 * Constructor functions
-* Variadic functions and arguments object
+* Variadic functions and the `arguments` object
 * If/switch statements
 * For/while/do loops
 * For-in loop
