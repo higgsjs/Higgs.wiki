@@ -1,3 +1,7 @@
+
+
+***
+
 **Whitespace**
 
  - Four spaces per tab. 
@@ -24,6 +28,8 @@
 
 ```
 
+***
+
 **Curly Braces**
 
  - Go on their own line:
@@ -41,6 +47,8 @@
     {
     {
 ```
+
+***
 
 **Semicolons**
 
@@ -67,6 +75,8 @@
     };
 ```
 
+***
+
 **Commas**
 
  - Go at the end of the line:
@@ -76,7 +86,9 @@
         baz : 'baz'
     };
 ```
-        
+
+***
+
 **Other**
- 
+
 Please have a look at some of the Higgs source code to get a general impression of the style being used.
