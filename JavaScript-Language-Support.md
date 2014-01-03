@@ -19,6 +19,7 @@ JavaScript features supported by Higgs include:
 * Regular expressions
 * UTF-16 strings and string operations
 * Integer and floating-point arithmetic
+* Automatic insertion of missing semicolons
 
 # Language Extensions
 
