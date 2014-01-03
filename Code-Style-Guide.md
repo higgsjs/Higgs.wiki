@@ -1,4 +1,3 @@
-
 **Whitespace**
 
  - Four spaces per tab. 
@@ -7,7 +6,7 @@
  - End files with one blank line.
  - Round braces are snug:
 ```js
-    \\ Like so:
+    // Like so:
 
     if (foobar)
     {
@@ -15,7 +14,7 @@
 
     foo(bar, baz);
 
-    \\ Not like:
+    // Not like:
 
     if ( foobar )
     {
