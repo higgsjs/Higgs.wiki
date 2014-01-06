@@ -22,8 +22,6 @@ These libraries are part of the JavaScript standard and are automatically access
 
 Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('libname')` syntax.
 
-_TODO: link to source and wiki page describing each library (when available)_
-
 * [console](https://github.com/maximecb/Higgs/wiki/Console-Library)
 * [csv](https://github.com/maximecb/Higgs/wiki/CSV-Library)
 * ffi
