@@ -4,21 +4,19 @@ This is a list of JavaScript libraries that are included in the Higgs repository
 
 These libraries are part of the JavaScript standard and are automatically accessible in Higgs, you do not need to import them. Loading of these libraries can be disabled by starting Higgs with the `--nostdlib` option.
 
-_TODO: link to relevant MDN pages_
-
 * [stdlib/array](https://github.com/maximecb/Higgs/blob/master/source/stdlib/array.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))
 * [stdlib/boolean](https://github.com/maximecb/Higgs/blob/master/source/stdlib/boolean.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
 * [stdlib/date](https://github.com/maximecb/Higgs/blob/master/source/stdlib/date.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date))
-* [stdlib/error](https://github.com/maximecb/Higgs/blob/master/source/stdlib/error.js)
-* [stdlib/function](https://github.com/maximecb/Higgs/blob/master/source/stdlib/function.js)
+* [stdlib/error](https://github.com/maximecb/Higgs/blob/master/source/stdlib/error.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error))
+* [stdlib/function](https://github.com/maximecb/Higgs/blob/master/source/stdlib/function.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
 * [stdlib/global](https://github.com/maximecb/Higgs/blob/master/source/stdlib/global.js)
-* [stdlib/json](https://github.com/maximecb/Higgs/blob/master/source/stdlib/json.js)
+* [stdlib/json](https://github.com/maximecb/Higgs/blob/master/source/stdlib/json.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))
 * [stdlib/map](https://github.com/maximecb/Higgs/blob/master/source/stdlib/map.js)
-* [stdlib/math](https://github.com/maximecb/Higgs/blob/master/source/stdlib/math.js)
-* [stdlib/number](https://github.com/maximecb/Higgs/blob/master/source/stdlib/number.js)
-* [stdlib/object](https://github.com/maximecb/Higgs/blob/master/source/stdlib/object.js)
-* [stdlib/regexp](https://github.com/maximecb/Higgs/blob/master/source/stdlib/regexp.js)
-* [stdlib/string](https://github.com/maximecb/Higgs/blob/master/source/stdlib/string.js)
+* [stdlib/math](https://github.com/maximecb/Higgs/blob/master/source/stdlib/math.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math))
+* [stdlib/number](https://github.com/maximecb/Higgs/blob/master/source/stdlib/number.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
+* [stdlib/object](https://github.com/maximecb/Higgs/blob/master/source/stdlib/object.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
+* [stdlib/regexp](https://github.com/maximecb/Higgs/blob/master/source/stdlib/regexp.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Regexp))
+* [stdlib/string](https://github.com/maximecb/Higgs/blob/master/source/stdlib/string.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 
 # Custom Libraries
 
