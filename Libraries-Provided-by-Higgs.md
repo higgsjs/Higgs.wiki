@@ -8,7 +8,7 @@ _TODO: link to relevant MDN pages_
 
 * [stdlib/array](https://github.com/maximecb/Higgs/blob/master/source/stdlib/array.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))
 * [stdlib/boolean](https://github.com/maximecb/Higgs/blob/master/source/stdlib/boolean.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean))
-* [stdlib/date](https://github.com/maximecb/Higgs/blob/master/source/stdlib/date.js)
+* [stdlib/date](https://github.com/maximecb/Higgs/blob/master/source/stdlib/date.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date))
 * [stdlib/error](https://github.com/maximecb/Higgs/blob/master/source/stdlib/error.js)
 * [stdlib/function](https://github.com/maximecb/Higgs/blob/master/source/stdlib/function.js)
 * [stdlib/global](https://github.com/maximecb/Higgs/blob/master/source/stdlib/global.js)
