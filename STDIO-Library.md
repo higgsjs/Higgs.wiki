@@ -108,3 +108,8 @@ io.stdout.write("Hello!");
 // Write to stderr
 io.stderr.write("Hello!");
 ```
+
+**Notes:**
+ - There is currently no support in stdio for wchar functions.
+ - Functions in the stdio library must be called in the context of the stdio module.
+`var fopen = io.fopen` will not work.
