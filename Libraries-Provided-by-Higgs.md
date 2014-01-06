@@ -24,7 +24,7 @@ Higgs comes with "batteries included". These custom libraries are not part of th
 
 _TODO: link to source and wiki page describing each library (when available)_
 
-* console
+* [console](https://github.com/maximecb/Higgs/wiki/Console-Library)
 * csv
 * ffi
 * stdio
