@@ -1,5 +1,4 @@
 
-
 ***
 
 **Whitespace**
@@ -34,18 +33,18 @@
 
  - Go on their own line:
 ```js
-    function foo()
-    {
-        return "bar";
-    }
+function foo()
+{
+    return "bar";
+}
 
-    if (foobar)
-    {
-    }
+if (foobar)
+{
+}
 
-    while (foobar)
-    {
-    {
+while (foobar)
+{
+}
 ```
 
 ***
@@ -54,25 +53,25 @@
 
  - After any expression, return statement, or var statement:
 ```js
-    var a = b;
+var a = b;
  
-    if (foo)
-    {
-    }
+if (foo)
+{
+}
 
-    while (foo)
-    {
-    }
+while (foo)
+{
+}
 
-    function baz()
-    {
-        return 42;
-    }
+function baz()
+{
+    return 42;
+}
 
-    var foo = function ()
-    {
-        return 42;
-    };
+var foo = function ()
+{
+    return 42;
+};
 ```
 
 ***
@@ -81,10 +80,29 @@
 
  - Go at the end of the line:
 ```js
-    var foo = {
-        bar : 'bar',
-        baz : 'baz'
-    };
+var foo = {
+    bar : 'bar',
+    baz : 'baz'
+};
+```
+
+***
+
+***Modules***
+
+ - Prepended with the Higgs license header (TODO: link).
+ - Enclosed in an IIFE (all files are evaluated in the same scope):
+```js
+(function()
+{
+
+    exports.myVar = 808;
+
+    exports.myFun = function()
+    {
+    }
+
+})();
 ```
 
 ***
