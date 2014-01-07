@@ -2,9 +2,9 @@
 
 **Whitespace**
 
- - Four space tab-width. 
+ - Four space indent/tab-width. 
  - Indent/align with spaces.
- - No tab characters.
+ - No tab characters
  - End files with one blank line.
  - Round braces are snug:
 ```js
@@ -102,7 +102,7 @@ function baz()
     return 42;
 }
 
-var foo = function ()
+var foo = function()
 {
     return 42;
 };
