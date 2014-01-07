@@ -2,27 +2,27 @@
 
 **Whitespace**
 
- - Four spaces per tab. 
+ - Four space tab-width. 
  - Indent/align with spaces.
  - No tab characters.
  - End files with one blank line.
  - Round braces are snug:
 ```js
-    // Like so:
+// Like so:
 
-    if (foobar)
-    {
-    }
+if (foobar)
+{
+}
 
-    foo(bar, baz);
+foo(bar, baz);
 
-    // Not like:
+// Not like:
 
-    if ( foobar )
-    {
-    }
+if ( foobar )
+{
+}
 
-    foo( bar, baz );
+foo( bar, baz );
 
 ```
 
@@ -44,6 +44,41 @@ if (foobar)
 while (foobar)
 {
 }
+```
+
+ - May be omitted in 'if', 'while', etc if the body is only one line:
+```js
+// Note: body goes on it's own line.
+
+// Like so:
+if (foo)
+    bar();
+
+// Not like:
+if (foo) bar();
+
+// Note: Lack/presence of braces should be consistent within a given statement.
+
+// Like so:
+if (foo)
+{
+    bar();
+    baz();
+}
+else
+{
+    quux();
+}
+
+// Not like:
+if (foo)
+{
+    bar();
+    baz();
+}
+else
+    quux(); 
+    
 ```
 
 ***
