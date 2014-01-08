@@ -2,8 +2,8 @@
 
 - D compiler ([DMD](http://dlang.org/dmd-linux.html) recommended)
 - POSIX compliant OS (Linux, Unix, MacOS X)
-- x86 64-bit CPU (if using the JIT compiler)
 - Python 2.7 (if regenerating object layouts)
+- x86 64-bit CPU
 
 **Compile/Install:**
 
