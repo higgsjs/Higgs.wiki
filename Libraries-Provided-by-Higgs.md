@@ -27,3 +27,7 @@ Higgs comes with "batteries included". These custom libraries are not part of th
 * ffi
 * [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library)
 * [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library)
+
+# Runtime Library
+
+This library is always loaded by Higgs. The runtime library is a self-hosted implementation of core JavaScript primitives, such as arithmetic operators. It is implemented using special [low-level primitives](https://github.com/maximecb/Higgs/wiki/Low-Level-Primitives) which allow direct expression of operations such as [type tag](http://en.wikipedia.org/wiki/Tagged_union) tests, pointer arithmetic and machine integer addition.
