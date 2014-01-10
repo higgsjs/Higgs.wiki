@@ -1,5 +1,15 @@
 This is a list of JavaScript libraries that are included in the Higgs repository and the default Higgs installation.
 
+# Custom Libraries
+
+Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('libname')` syntax.
+
+* [console](https://github.com/maximecb/Higgs/wiki/Console-Library)
+* [csv](https://github.com/maximecb/Higgs/wiki/CSV-Library)
+* ffi
+* [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library)
+* [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library)
+
 # Standard Libraries
 
 These libraries are part of the JavaScript standard and are automatically accessible in Higgs, you do not need to import them. Loading of these libraries can be disabled by starting Higgs with the `--nostdlib` option.
@@ -18,16 +28,6 @@ These libraries are part of the JavaScript standard and are automatically access
 * [stdlib/regexp](https://github.com/maximecb/Higgs/blob/master/source/stdlib/regexp.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Regexp))
 * [stdlib/string](https://github.com/maximecb/Higgs/blob/master/source/stdlib/string.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))
 
-# Custom Libraries
-
-Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('libname')` syntax.
-
-* [console](https://github.com/maximecb/Higgs/wiki/Console-Library)
-* [csv](https://github.com/maximecb/Higgs/wiki/CSV-Library)
-* ffi
-* [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library)
-* [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library)
-
 # Runtime Library
 
-This library is always loaded by Higgs. The runtime library is a self-hosted implementation of core JavaScript primitives, such as arithmetic operators. It is implemented using special [low-level primitives](https://github.com/maximecb/Higgs/wiki/Low-Level-Primitives) which allow direct expression of operations such as [type tag](http://en.wikipedia.org/wiki/Tagged_union) tests, pointer arithmetic and machine integer addition.
+The runtime library is always loaded by Higgs and cannot be disabled. It is a self-hosted implementation of core JavaScript primitives, such as arithmetic operators. The runtime is the foundation on which the standard library is built. It is implemented in an extended JavaScript dialect using special [low-level primitives](https://github.com/maximecb/Higgs/wiki/Low-Level-Primitives) which allow direct expression of operations such as [type tag](http://en.wikipedia.org/wiki/Tagged_union) tests, pointer arithmetic and machine integer addition.
