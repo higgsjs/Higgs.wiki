@@ -1,6 +1,6 @@
 **Requirements:**
 
-- D compiler ([DMD](http://dlang.org/dmd-linux.html) recommended)
+- D compiler (latest [DMD](http://dlang.org/dmd-linux.html) recommended)
 - POSIX compliant OS (Linux, Unix, MacOS X)
 - Python 2.7 (if regenerating object layouts)
 - x86 64-bit CPU
