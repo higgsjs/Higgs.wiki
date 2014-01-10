@@ -9,7 +9,7 @@ These libraries are part of the JavaScript standard and are automatically access
 * [stdlib/date](https://github.com/maximecb/Higgs/blob/master/source/stdlib/date.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date))
 * [stdlib/error](https://github.com/maximecb/Higgs/blob/master/source/stdlib/error.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error))
 * [stdlib/function](https://github.com/maximecb/Higgs/blob/master/source/stdlib/function.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
-* [stdlib/global](https://github.com/maximecb/Higgs/blob/master/source/stdlib/global.js)
+* [stdlib/global](https://github.com/maximecb/Higgs/blob/master/source/stdlib/global.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects))
 * [stdlib/json](https://github.com/maximecb/Higgs/blob/master/source/stdlib/json.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))
 * [stdlib/map](https://github.com/maximecb/Higgs/blob/master/source/stdlib/map.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map))
 * [stdlib/math](https://github.com/maximecb/Higgs/blob/master/source/stdlib/math.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math))
