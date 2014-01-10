@@ -2,7 +2,7 @@ To begin with, you should install Higgs. See the [Quickstart](https://github.com
 
 # Reporting and Fixing Bugs
 
-If you've found a bug in Higgs, either [open a new issue](https://github.com/maximecb/Higgs/issues/new) and tag it with the "bug" tag, or write a regression test (a failing test exposing the bug) and send us a pull request containing the failing test. Try to fit the entire test in one JS file, and try to come up with the smallest possible test that exposes the bug. The JS file containing the failing test should be added under the source/tests directory. You may take a stab at trying to fix the bug yourself if you feel inclined to do so. If you think you've found the probable cause or have some suspicion of it, explain your findings in the issue page.
+If you've found a bug in Higgs, either [open a new issue](https://github.com/maximecb/Higgs/issues/new) and tag it with the "bug" tag, or write a regression test (a failing test exposing the bug) and send us a pull request containing the failing test. Try to fit the entire test in one JS file, and try to come up with the smallest possible piece of code that exposes the bug. The JS file containing the failing test should be added under the source/tests directory. You may take a stab at trying to fix the bug yourself if you feel inclined to do so. If you think you've found the probable cause or have some suspicion of it, explain your findings in the issue page.
 
 # Contributing New Features
 
