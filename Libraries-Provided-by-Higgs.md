@@ -11,7 +11,7 @@ These libraries are part of the JavaScript standard and are automatically access
 * [stdlib/function](https://github.com/maximecb/Higgs/blob/master/source/stdlib/function.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function))
 * [stdlib/global](https://github.com/maximecb/Higgs/blob/master/source/stdlib/global.js)
 * [stdlib/json](https://github.com/maximecb/Higgs/blob/master/source/stdlib/json.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON))
-* [stdlib/map](https://github.com/maximecb/Higgs/blob/master/source/stdlib/map.js)
+* [stdlib/map](https://github.com/maximecb/Higgs/blob/master/source/stdlib/map.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map))
 * [stdlib/math](https://github.com/maximecb/Higgs/blob/master/source/stdlib/math.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math))
 * [stdlib/number](https://github.com/maximecb/Higgs/blob/master/source/stdlib/number.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number))
 * [stdlib/object](https://github.com/maximecb/Higgs/blob/master/source/stdlib/object.js) ([MDN documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))
