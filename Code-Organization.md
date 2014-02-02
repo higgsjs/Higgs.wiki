@@ -1,8 +1,14 @@
 This page describes the organization of the [/source](https://github.com/maximecb/Higgs/tree/master/source) directory.
 
+benchmark.py is a script used to benchmark the performance of Higgs JIT and gather a variety of metrics.
+
 # /source/parser
 
 This directory contains the source code of the lexer and parser and related tests. Both are written from scratch without the help of lexer/parser generators (e.g.: lex and yacc).
+
+# /source/ir
+
+Code relating to the construction, analysis and transformation of the Intermediate Representation (IR). The Abstract Syntax Trees (AST) produced by the parser are transformed into this SSA-form IR, which is more practical for a compiler to work with.
 
 # /source/runtime
 
