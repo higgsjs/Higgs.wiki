@@ -1,0 +1,1 @@
+This page describes the organization of the [/source](https://github.com/maximecb/Higgs/tree/master/source) directory.
