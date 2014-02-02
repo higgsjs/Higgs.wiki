@@ -2,7 +2,7 @@ This page describes the organization of the [/source](https://github.com/maximec
 
 [benchmark.py](https://github.com/maximecb/Higgs/blob/master/source/benchmark.py) is a Python script used to benchmark the performance of Higgs JIT and gather a variety of metrics.
 
-[options.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) Describes the command-line option for the Higgs binary.
+[options.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) Describes the command-line options (switches) for the Higgs binary.
 
 # /source/parser
 
