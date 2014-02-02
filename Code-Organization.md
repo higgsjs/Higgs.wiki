@@ -2,6 +2,8 @@ This page describes the organization of the [/source](https://github.com/maximec
 
 [benchmark.py](https://github.com/maximecb/Higgs/blob/master/source/benchmark.py) is a Python script used to benchmark the performance of Higgs JIT and gather a variety of metrics.
 
+[options.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) Describes the command-line option for the Higgs binary.
+
 # /source/parser
 
 This directory contains the source code of the lexer and parser and related tests. Both are written from scratch without the help of lexer/parser generators (e.g.: lex and yacc).
@@ -31,3 +33,7 @@ Unit tests meant to ensure that Higgs produces the expected results. We are alwa
 # /source/benchmarks
 
 Benchmarks used to test the performance and proper functioning of Higgs.
+
+# /source/util
+
+Contains miscellaneous utility code used by Higgs.
