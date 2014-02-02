@@ -10,6 +10,10 @@ vm.d defines the VM class and other structures, such as value/type pairs at the 
 
 runtime.js contains the self-hosted runtime primitives, written in extended JavaScript. The semantics of arithmetic and logical operators are defined in this file.
 
+# /source/stdlib
+
+Implementation of the JavaScript [standard library](https://github.com/maximecb/Higgs/wiki/Libraries-Provided-by-Higgs#wiki-standard-libraries) (e.g.: Array, Number, String, Function classes). This is written in extended JavaScript and relies on the runtime library primitives.
+
 # /source/jit
 
 Implementation of the lazy incremental Higgs JIT and x86 machine code generation.
