@@ -17,3 +17,7 @@ Implementation of the lazy incremental Higgs JIT and x86 machine code generation
 # /source/tests
 
 Unit tests meant to ensure that Higgs produces the expected results. We are always adding new tests in this directory. Tests relating to custom libraries should go under /source/tests/lib.
+
+# /source/benchmarks
+
+Benchmarks used to test the performance and proper functioning of Higgs.
