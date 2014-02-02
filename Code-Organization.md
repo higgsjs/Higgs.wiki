@@ -1,6 +1,6 @@
 This page describes the organization of the [/source](https://github.com/maximecb/Higgs/tree/master/source) directory.
 
-benchmark.py is a script used to benchmark the performance of Higgs JIT and gather a variety of metrics.
+[benchmark.py](https://github.com/maximecb/Higgs/blob/master/source/benchmark.py) is a script used to benchmark the performance of Higgs JIT and gather a variety of metrics.
 
 # /source/parser
 
