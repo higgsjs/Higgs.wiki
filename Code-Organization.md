@@ -24,7 +24,7 @@ Implementation of the JavaScript [standard library](https://github.com/maximecb/
 
 # /source/jit
 
-Implementation of the lazy incremental Higgs JIT and x86 machine code generation.
+Implementation of the lazy incremental [Higgs JIT](https://github.com/maximecb/Higgs/wiki/The-Higgs-JIT) and x86 machine code generation.
 
 # /source/tests
 
