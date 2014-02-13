@@ -24,8 +24,8 @@ JavaScript features supported by Higgs include:
 
 Some features currently missing from Higgs are:
 
-* The `with` statement, which is not yet implemented
 * Getters and setters
+* The `with` statement, which is not yet implemented
 * Property attributes (e.g.: non-enumerable, read-only)
 
 # Language Extensions
