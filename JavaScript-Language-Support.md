@@ -26,6 +26,6 @@ JavaScript features supported by Higgs include:
 
 Higgs also supports some custom extensions to JavaScript:
 
-* Low-level arithmetic and pointer manipulation primitives
+* [Low-level primitives](https://github.com/maximecb/Higgs/wiki/Low-Level-Primitives) for arithmetic and pointer manipulation
 * A Foreign Function Interface (FFI) library for interfacing with C code
 * A simple module system based on CommonJS Modules v1.0
