@@ -22,6 +22,12 @@ JavaScript features supported by Higgs include:
 * Integer and floating-point arithmetic
 * Automatic insertion of missing semicolons
 
+Some features currently missing from Higgs are:
+
+* The `with` statement, which is not yet implemented
+* Getters and setters
+* Property attributes (e.g.: non-enumerable, read-only)
+
 # Language Extensions
 
 Higgs also supports some custom extensions to JavaScript:
