@@ -31,4 +31,17 @@ print(output.read());
 
 // Exit with return code
 stdlib.exit(0);
+
+// Fork the current process
+pid = fork();
+
+if (pid == -1)
+    print('issue with forking');
+else if (pid == 0)
+    print('in child process');
+else
+    print('in parent process');
+
+// Wait for a child process to terminate
+waitpid(pid, $nullptr, 0);
 ```
