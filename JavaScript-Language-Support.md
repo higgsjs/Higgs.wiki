@@ -47,4 +47,4 @@ Support for some ES6 features is planned. Notably:
 * Template strings
 * For-of loops
 
-These features will be added progressively as the ES6 standard becomes finalized. Implementation of ES6 features will depend on available time and the complexity of the changes required to implement these.
+These features will be added progressively as the ES6 standard becomes finalized. Implementation of ES6 features will depend on available time and the complexity of the changes required to implement these. Support for the easier to implement features will come sooner.
