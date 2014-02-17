@@ -43,7 +43,8 @@ Higgs also supports some custom extensions to JavaScript:
 Support for some ES6 features is planned. Notably:
 
 * The `let` syntax for variable declarations
-* Abridged lambda syntax
+* Abridged lambda syntax (arrow functions)
 * Template strings
+* For-of loops
 
 These features will be added progressively as the ES6 standard becomes finalized. Implementation of ES6 features will depend on available time and the complexity of the changes required to implement these.
