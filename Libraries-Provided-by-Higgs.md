@@ -2,7 +2,7 @@ This is a list of JavaScript libraries that are included in the Higgs repository
 
 # Custom Libraries
 
-Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs, and can be accessed by first importing them with the `require('lib/libname')` syntax.
+Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs.
 
 * [console](https://github.com/maximecb/Higgs/wiki/Console-Library) (console logging)
 * [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory tree traversal)
@@ -11,6 +11,10 @@ Higgs comes with "batteries included". These custom libraries are not part of th
 * [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library) (C stdio)
 * [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library) (C stdlib)
 * [test](https://github.com/maximecb/Higgs/blob/master/source/lib/test.js) (unit test utilities)
+
+To access any of these libraries, import them with the `require('lib/libname')` syntax, for example:
+
+`io = import('lib/stdio')`
 
 # Standard Libraries
 
