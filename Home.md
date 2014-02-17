@@ -4,7 +4,7 @@ Higgs is a JIT compiler for JavaScript targetting x86-64 platforms.
 
 ### Info
 
- - [Quickstart](https://github.com/maximecb/Higgs/wiki/Quickstart)
+ - [Quickstart](https://github.com/maximecb/Higgs/blob/master/README.md)
  - [JavaScript Support](https://github.com/maximecb/Higgs/wiki/JavaScript-Language-Support)
  - [Libraries](https://github.com/maximecb/Higgs/wiki/Libraries-Provided-by-Higgs)
  - [Code Organization](https://github.com/maximecb/Higgs/wiki/Code-Organization)
