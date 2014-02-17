@@ -7,7 +7,7 @@ Higgs comes with "batteries included". These custom libraries are not part of th
 * [console](https://github.com/maximecb/Higgs/wiki/Console-Library) (console logging)
 * [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory tree traversal)
 * [csv](https://github.com/maximecb/Higgs/wiki/CSV-Library) (Comma Separated Value spreadsheets)
-* ffi (Foreign Function Interface)
+* [ffi](https://github.com/maximecb/Higgs/blob/master/source/lib/ffi.js) (Foreign Function Interface)
 * [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library) (C stdio)
 * [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library) (C stdlib)
 * [test](https://github.com/maximecb/Higgs/blob/master/source/lib/test.js) (unit test utilities)
