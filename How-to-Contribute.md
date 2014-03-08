@@ -10,4 +10,4 @@ If you want to contribute features to Higgs, take a look at the [open issues](ht
 
 Ideally, before you begin work on a new feature for Higgs, you should signify your interest, either by contacting us directly or simply by posting on the issues page. This is to ensure that there aren't multiple people working on fixing the same issue. To familiarize yourself with the Higgs source, you may want to read the [Code Organization](https://github.com/maximecb/Higgs/wiki/Code-Organization) page. You should also take a look at the [Code Style Guide](https://github.com/maximecb/Higgs/wiki/Code-Style-Guide) before you begin to write code to be included in Higgs.
 
-Once your new contribution is ready, send us a pull request. As with bug fixes, We encourage you to include tests verifying that your currently produces the correct behavior and continues to do so should someone modify it in the future.
+Once your new contribution is ready, send us a pull request. As with bug fixes, we encourage you to include tests verifying that your currently produces the correct behavior and continues to do so should someone modify it in the future.
