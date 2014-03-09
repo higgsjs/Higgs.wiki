@@ -10,7 +10,7 @@ The D programming language provides special [unittest functions](http://dlang.or
 
 **test-runner.js**
 
-Most of the tests for Higgs are handled by [test-runner.js](https://github.com/maximecb/Higgs/blob/master/source/test-runner.js); it is run during the `make test` target after the test binary is compiled. The test-runner first loads [lib/test](https://github.com/maximecb/Higgs/blob/master/source/lib/test.js) so that tests will have access to the various assert and utility functions it provides. Then it traverses the directories in `source/tests` loading each file in lexicographic order (this is done so that the most important tests can be run first). The `test-runner` will fork before loading each test to prevent tests from interfering with each other.
+Most of the tests for Higgs are handled by [test-runner.js](https://github.com/maximecb/Higgs/blob/master/source/test-runner.js); it is run during the `make test` target after the test binary is compiled. The test-runner first loads [lib/test](https://github.com/maximecb/Higgs/blob/master/source/lib/test.js) so that tests will have access to the various assert and utility functions it provides. Then it traverses the directories in `source/tests` (except `tests/core`) loading each file in lexicographic order (this is done so that the most important tests can be run first). The `test-runner` will fork before loading each test to prevent tests from interfering with each other.
 
 When you fix a bug, add a new feature, etc you should check if an appropriate set of tests exists already and if so, add the necessary ones for your changes. If it doesn't exist, create a new file for your set of tests. Ideally each file should be fairly focused in terms of what it tests.
 
