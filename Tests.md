@@ -14,5 +14,5 @@ Most of the tests for Higgs are handled by [test-runner.js](https://github.com/m
 
 When you fix a bug, add a new feature, etc you should check if an appropriate set of tests exists already and if so, add the necessary ones for your changes. If it doesn't exist, create a new file for your set of tests. Ideally each file should be fairly focused in terms of what it tests.
 
-When *reporting* a bug, it would be greatly appreciated if you can provide tests which demonstrate the bug so that these can be used to check for regressions.
+When *reporting* a bug, it would be greatly appreciated if you could provide tests which demonstrate the bug so that these can be used to check for regressions after it is fixed.
 
