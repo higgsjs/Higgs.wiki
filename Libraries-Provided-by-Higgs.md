@@ -14,7 +14,7 @@ Higgs comes with "batteries included". These custom libraries are not part of th
 
 To access any of these libraries, import them with the `require('lib/libname')` syntax, for example:
 
-`io = import('lib/stdio')`
+`io = require('lib/stdio')`
 
 # Standard Libraries
 
