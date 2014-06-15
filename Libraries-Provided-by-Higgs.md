@@ -5,8 +5,9 @@ This is a list of JavaScript libraries that are included in the Higgs repository
 Higgs comes with "batteries included". These custom libraries are not part of the JavaScript standard, but ship with Higgs:
 
 * [console](https://github.com/maximecb/Higgs/wiki/Console-Library) (console logging)
-* [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory tree traversal)
 * [csv](https://github.com/maximecb/Higgs/wiki/CSV-Library) (Comma Separated Value spreadsheets)
+* [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory tree traversal)
+* [draw](https://github.com/maximecb/Higgs/blob/master/source/lib/draw.js) (2D drawing)
 * [ffi](https://github.com/maximecb/Higgs/blob/master/source/lib/ffi.js) (Foreign Function Interface)
 * [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library) (C stdio)
 * [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library) (C stdlib)
