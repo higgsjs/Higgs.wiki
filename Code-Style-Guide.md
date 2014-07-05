@@ -6,7 +6,7 @@ These are the basic style guidelines for Higgs JavaScript code. If you are submi
 
 You may want to run your code through [jshint](http://www.jshint.com/docs/) before submitting it. This will catch some (but not all) style violations, as well as possible errors. An appropriate `.jshintrc` file is in the repo - if you use the command line `jshint` tool, it will pick it up automatically or you can copy the settings into the online tool.
 
-**Notes:**
+*Notes:*
  - These guidelines only apply to **Higgs** JavaScript; the repository contains some 3rd party benchmarks/tests which use different styles/conventions.
  - If you are modifying/reading a Higgs JavaScript file and there are style violations (or jshint errors), please add to or open an [issue](https://github.com/maximecb/Higgs/issues/new) for that file.
 
@@ -124,7 +124,7 @@ var foo = function()
 
 **Strings**
 
- - Should use `''`, not `""`
+ - Should use `''`, not `""`:
 
 ```js
 // Like so:
