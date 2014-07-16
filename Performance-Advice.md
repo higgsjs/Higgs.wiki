@@ -12,7 +12,9 @@ In Higgs, global variables are properties of the global object. As such, the sam
 
 # Function calls
 
-In general, function calls are relatively slow. At the time of this writing, Higgs only inlines runtime library calls and nothing else. Hence, for highly performance critical code, function calls should be avoided if possible. What is particularly important to avoid is multi-layer abstraction patterns involving several levels of function calls.
+In general, function calls are relatively slow. At the time of this writing, Higgs only inlines runtime library calls and nothing else. Hence, for highly performance-critical code, function calls should be avoided if possible. What is particularly important to avoid is multi-layer abstraction patterns involving several levels of function calls.
+
+Creating closures, that is nested functions that capture local variables of parent functions, allocates a function object on the heap. As such, you should ideally allocate closures once and reuse them, and avoid allocating new closures very frequently, particularly in performance-critical code.
 
 # Arrays
 
