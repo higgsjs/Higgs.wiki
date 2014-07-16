@@ -11,3 +11,5 @@ Using objects as if they were dictionaries is unfortunately very slow in Higgs. 
 # Function calls
 
 # Strings
+
+String concatenation is currently very slow in Higgs. Every concatenation operation will copy both strings into a concatenated string. As such, it's inefficient to build large strings by iteratively appending small strings. If you intend to concatenate many strings together, it may be preferable to add all the strings to an array, and then use the [concat method](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/concat) of the string library in conjunction with apply.
