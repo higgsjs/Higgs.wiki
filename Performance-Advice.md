@@ -8,11 +8,15 @@ Using objects as if they were dictionaries is unfortunately very slow in Higgs. 
 
 # Global Variables
 
-In Higgs, global variables are properties of the global object. As such, the same performance advice that applies to regular objects applies to globals. That is, you should avoid deleting global properties or changing their type if possible. In addition to this, Higgs is able to take advantage of the fact that global constants can be resolved at compilation time. Hence, if a global value is a constant, you should mark it as such using Object.defineProperty with the attributes `writable` and `configurable` attributes set to `false`.
+In Higgs, global variables are properties of the global object. As such, the same performance advice that applies to regular objects applies to globals. That is, you should avoid deleting global properties or changing their type if possible. In addition to this, Higgs is able to take advantage of the fact that global constants can be resolved at compilation time. Hence, if a global value is a constant, you should mark it as such using [Object.defineProperty](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty) with the attributes `writable` and `configurable` attributes set to `false`.
 
 # Function calls
 
 In general, function calls are relatively slow. At the time of this writing, Higgs only inlines runtime library calls and nothing else. Hence, for highly performance critical code, function calls should be avoided if possible. What is particularly important to avoid is multi-layer abstraction patterns involving several levels of function calls.
+
+# Arrays
+
+Higgs does not support array holes (deleting items in the middle of arrays). For performance, it is better to fill arrays starting from index 0, and to keep the types of array elements uniform (e.g.: all integers or all strings or all objects of the same shape).
 
 # Strings
 
