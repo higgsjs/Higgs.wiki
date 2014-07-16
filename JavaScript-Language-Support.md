@@ -5,6 +5,8 @@ JavaScript features supported by Higgs include:
 * Objects and methods
 * Dynamic addition and deletion of object properties
 * Prototype-based inheritance
+* Property attributes (writable/enumerable/configurable)
+* Getter and setter methods (accessors)
 * Garbage-collection
 * Dynamically resizeable arrays
 * Closures
