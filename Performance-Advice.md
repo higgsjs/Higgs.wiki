@@ -1,4 +1,4 @@
-Higgs is an optimizing JIT compiler. Writing code that performs best on Higgs requires an understanding of the capabilities of the said compiler. Some uses of the JavaScript language are much more difficult or impossible for Higgs to effectively optimize. This page condenses advice to write better performing code.
+Higgs is an optimizing JIT compiler. Writing code that performs best on Higgs requires an understanding of the capabilities of the said compiler. Some uses of the JavaScript language are much more difficult or impossible for Higgs to effectively optimize. This page condenses advice to write better performing code. The advice provided may be similar in part to the advice given for writing efficient code for SpiderMonkey or V8, but much of it is based features and limitations that are specific to Higgs.
 
 # Objects
 
