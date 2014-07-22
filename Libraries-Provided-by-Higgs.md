@@ -9,7 +9,7 @@ Higgs comes with "batteries included". These custom libraries are not part of th
 * [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory tree traversal)
 * [draw](https://github.com/maximecb/Higgs/blob/master/source/lib/draw.js) (2D drawing)
 * [ffi](https://github.com/maximecb/Higgs/blob/master/source/lib/ffi.js) (Foreign Function Interface)
-* [random](https://github.com/maximecb/Higgs/blob/master/source/lib/random.js) (Random numbers/behaviors)
+* [random](https://github.com/maximecb/Higgs/blob/master/source/lib/random.js) (Random numbers and actions)
 * [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library) (C stdio)
 * [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library) (C stdlib)
 * [test](https://github.com/maximecb/Higgs/blob/master/source/lib/test.js) (unit test utilities)
