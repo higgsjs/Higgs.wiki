@@ -1,1 +1,0 @@
-http://tach4n.wordpress.com/2013/09/19/higgs-ffi-calling-c-from-js/
