@@ -16,7 +16,9 @@ Code relating to the construction, analysis and transformation of the Intermedia
 
 vm.d defines the VM class and other structures, such as value/type pairs at the core of the Higgs virtual machine.
 
-runtime.js contains the self-hosted runtime primitives, written in extended JavaScript. The semantics of arithmetic and logical operators are defined in this file.
+[gc.d](https://github.com/maximecb/Higgs/blob/master/source/runtime/gc.d) is the implementation of the copying, stop-the-world Garbage Collector (GC) Higgs uses to manage JS objects. This GC is distinct from the D garbage collector.
+
+[runtime.js](https://github.com/maximecb/Higgs/blob/master/source/runtime/runtime.js) contains the self-hosted runtime primitives, written in extended JavaScript. The semantics of arithmetic and logical operators are defined in this file.
 
 # /source/stdlib
 
