@@ -32,7 +32,7 @@ Unit tests meant to ensure that Higgs produces the expected results. We are alwa
 
 # /source/benchmarks
 
-Benchmarks used to test the performance and proper functioning of Higgs. Contains benchmarks from the classic SunSpider and V8 suites as well as [microbenchmarks](https://github.com/maximecb/Higgs/blob/master/source/benchmarks/micro) designed to study the machine code and performance characteristics for specific language constructs.
+Benchmarks used to test the performance and proper functioning of Higgs. Contains benchmarks from the classic SunSpider and V8 suites as well as [microbenchmarks](https://github.com/maximecb/Higgs/blob/master/source/benchmarks/micro) designed to study the generated machine code and performance characteristics for specific language constructs.
 
 # /source/util
 
