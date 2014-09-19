@@ -2,7 +2,9 @@ This page describes the organization of the [/source](https://github.com/maximec
 
 [benchmark.py](https://github.com/maximecb/Higgs/blob/master/source/benchmark.py) is a Python script used to benchmark the performance of Higgs JIT and gather a variety of metrics.
 
-[options.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) Describes the command-line options (switches) for the Higgs binary.
+[options.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) describes the command-line options (switches) for the Higgs binary.
+
+[stats.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) contains code to gather various statistics about performance and program execution characteristics. The statistics gathered are helpful in understanding performance bottlenecks.
 
 # /source/parser
 
@@ -10,11 +12,13 @@ This directory contains the source code of the lexer and parser and related test
 
 # /source/ir
 
-Code relating to the construction, analysis and transformation of the Intermediate Representation (IR) (see [/source/ir/ir.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ir.d) and [/source/ir/ops.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ops.d)). The Abstract Syntax Trees (AST) produced by the parser are transformed into this SSA-form IR, which is more practical for a compiler to work with (see [/source/ir/ast.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ast.d)).
+Code relating to the construction, analysis and transformation of the Intermediate Representation (IR) (see [ir.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ir.d) and [ops.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ops.d)). The Abstract Syntax Trees (AST) produced by the parser are transformed into this SSA-form IR, which is more practical for a compiler to work with (see [ast.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ast.d)).
 
 # /source/runtime
 
-vm.d defines the VM class and other structures, such as value/type pairs at the core of the Higgs virtual machine.
+[vm.d](https://github.com/maximecb/Higgs/blob/master/source/runtime/vm.d) defines the VM class and other structures, such as value/type pairs at the core of the Higgs virtual machine.
+
+[object.d](https://github.com/maximecb/Higgs/blob/master/source/runtime/object.d) is code used by the VM to manipulate JS objects (including arrays and closures). This code is mostly used during VM initialization and to handle edge cases. The JIT bypasses this code and generates optimized machine code to access object properties when possible.
 
 [gc.d](https://github.com/maximecb/Higgs/blob/master/source/runtime/gc.d) is the implementation of the copying, stop-the-world Garbage Collector (GC) Higgs uses to manage JS objects. This GC is distinct from the D garbage collector.
 
