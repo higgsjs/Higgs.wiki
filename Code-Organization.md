@@ -10,7 +10,7 @@ This directory contains the source code of the lexer and parser and related test
 
 # /source/ir
 
-Code relating to the construction, analysis and transformation of the Intermediate Representation (IR). The Abstract Syntax Trees (AST) produced by the parser are transformed into this SSA-form IR, which is more practical for a compiler to work with.
+Code relating to the construction, analysis and transformation of the Intermediate Representation (IR). The Abstract Syntax Trees (AST) produced by the parser are transformed into this SSA-form IR, which is more practical for a compiler to work with (see [/source/ir/ast.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ast.d)).
 
 # /source/runtime
 
