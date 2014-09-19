@@ -4,7 +4,7 @@ This page describes the organization of the [/source](https://github.com/maximec
 
 [options.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) describes the command-line options (switches) for the Higgs binary.
 
-[stats.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) contains code to gather various statistics about performance and program execution characteristics. The statistics gathered are helpful in understanding performance bottlenecks.
+[stats.d](https://github.com/maximecb/Higgs/blob/master/source/options.d) contains code to gather various metrics about performance and program execution characteristics. The statistics gathered are helpful in understanding performance bottlenecks.
 
 # /source/parser
 
