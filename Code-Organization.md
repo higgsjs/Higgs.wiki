@@ -26,7 +26,7 @@ Code relating to the construction, analysis and transformation of the Intermedia
 
 # /source/stdlib
 
-Implementation of the JavaScript [standard library](https://github.com/maximecb/Higgs/wiki/Libraries-Provided-by-Higgs#wiki-standard-libraries) (e.g.: Array, Number, String, Function classes). This is written in extended JavaScript and relies on the runtime library primitives.
+Implementation of the JavaScript [standard library](https://github.com/maximecb/Higgs/wiki/Libraries-Provided-by-Higgs#wiki-standard-libraries) (e.g.: Array, Number, String, Function classes). This is written in extended JavaScript and relies on the runtime library primitives (see [runtime.js](https://github.com/maximecb/Higgs/blob/master/source/runtime/runtime.js)).
 
 # /source/jit
 
