@@ -12,7 +12,7 @@ This directory contains the source code of the lexer and parser and related test
 
 # /source/ir
 
-Code relating to the construction, analysis and transformation of the Intermediate Representation (IR) (see [ir.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ir.d) and [ops.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ops.d)). The Abstract Syntax Trees (AST) produced by the parser are transformed into this SSA-form IR, which is more practical for a compiler to work with (see [ast.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ast.d)).
+Code relating to the construction, analysis and transformation of the Intermediate Representation (IR) (see [ir.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ir.d) and [ops.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ops.d)). The Abstract Syntax Trees (AST) produced by the parser are transformed into this [SSA-form](http://en.wikipedia.org/wiki/Static_single_assignment_form) IR, which is more practical for a compiler to work with (see [ast.d](https://github.com/maximecb/Higgs/blob/master/source/ir/ast.d)).
 
 # /source/runtime
 
