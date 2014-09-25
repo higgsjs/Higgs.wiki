@@ -1,4 +1,4 @@
-Higgs has a library to to allow you to pretty-print objects/data to stdout.
+Higgs has a library to to allow you to pretty-print objects/data to stdout and read input from stdin.
 
 *Importing:*
 
