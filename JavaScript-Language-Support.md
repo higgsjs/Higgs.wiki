@@ -28,7 +28,7 @@ JavaScript features supported by Higgs include:
 Some features currently missing from Higgs are:
 
 * The `with` statement, which is not yet implemented
-* The `eval` statement cannot access local variables, only globals
+* Code evaluated with `eval()` cannot access local variables, only globals
 
 # Language Extensions
 
