@@ -17,7 +17,7 @@ JavaScript features supported by Higgs include:
 * For-in loop
 * Exceptions and try/catch/finally
 * Dynamic code loading with the `load()` function
-* Evaluation of code strings in the global scope with `eval`
+* Evaluation of code strings in the global scope with `eval()`
 * JSON.parse and JSON.stringify
 * Regular expressions
 * ES6 Map and Set classes
