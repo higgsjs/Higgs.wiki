@@ -24,4 +24,4 @@ Higgs does not support array holes (deleting items in the middle of arrays). For
 
 # Strings
 
-String concatenation is currently very slow in Higgs. Every concatenation operation will copy both strings into a concatenated string. As such, it's inefficient to build large strings by iteratively appending small strings. If you intend to concatenate many strings together, it may be preferable to add all the strings to an array, and then use the [concat method](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/concat) of the string library in conjunction with apply.
+Higgs now implements [ropes](http://blog.cdleary.com/2012/01/string-representation-in-spidermonkey/) to optimize iterative string appending using the `+=` operator. Concatenations are performed lazily, only when the concatenated string needs to be accessed.
