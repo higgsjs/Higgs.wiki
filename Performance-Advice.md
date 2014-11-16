@@ -20,7 +20,7 @@ Creating closures, that is nested functions that capture local variables of pare
 
 # Arrays
 
-Higgs does not support array holes (deleting items in the middle of arrays). For performance, it is better to fill arrays starting from index 0, and to keep the types of array elements uniform (e.g.: all integers or all strings or all objects of the same shape).
+Higgs does not support array holes (deleting items in the middle of arrays). For performance, it is better to fill arrays starting from index 0, and to keep the types of array elements uniform (e.g.: all integers or all strings or all objects of the same shape). For efficiency, we recommend that you set the length of an array at creation time (e.g.: `new Array(100)`) instead of "growing" the array by writing past the end of it.
 
 # Strings
 
