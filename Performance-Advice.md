@@ -24,4 +24,4 @@ Higgs does not support array holes (deleting items in the middle of arrays). For
 
 # Strings
 
-Higgs now implements [ropes](http://blog.cdleary.com/2012/01/string-representation-in-spidermonkey/) to optimize iterative string appending using the `+=` operator. Concatenations are performed lazily, only when the concatenated string needs to be accessed.
+Higgs now implements [ropes](http://blog.cdleary.com/2012/01/string-representation-in-spidermonkey/) to optimize iterative string appending using the `+=` operator. Concatenations are delayed and performed lazily when the concatenated string needs to be accessed. Note that at the time of this writing, only string appending, but not prepending, is optimized in this manner.
