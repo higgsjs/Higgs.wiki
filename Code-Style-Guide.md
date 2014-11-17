@@ -154,16 +154,15 @@ var foo = {
  - Prepended with the Higgs license header (TODO: link).
  - Enclosed in an [IIFE](http://en.wikipedia.org/wiki/Immediately-invoked_function_expression) (all files are evaluated in the same scope):
 ```js
-(function()
+(function(exports)
 {
-
     exports.myVar = 808;
 
     exports.myFun = function()
     {
     }
 
-})();
+})(exports);
 ```
 
 ***
