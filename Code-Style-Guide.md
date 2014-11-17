@@ -15,8 +15,7 @@ You may want to run your code through [jshint](http://www.jshint.com/docs/) befo
 **Whitespace**
 
  - Four space indent/tab-width. 
- - Indent/align with spaces.
- - No tab characters
+ - Indent/align with spaces, _no tab characters_
  - End files with one blank line.
  - Round braces are snug:
 ```js
