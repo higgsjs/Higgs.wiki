@@ -13,7 +13,8 @@ For examples of libraries interfaced using the FFI, see:
 ## Interfacing with C Structs
 
 ```js
-var ffi = import('lib/ffi');
+// First import the FFI library
+var ffi = require('lib/ffi');
 
 // Declaring a struct type
 ffi.c.cdef(`
