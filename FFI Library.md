@@ -43,6 +43,8 @@ var ptr = myStruct.ptr;
 var size = ffi.c.ctypes['struct MyStruct'];
 ```
 
+Note that unions are interfaced in an identical way to structs.
+
 ## C Strings
 
 JavaScript and C strings are not the same. The strings allocated by Higgs are in UTF-16 format and are allocated within Higgs' own garbage-collected heap. C strings are raw pointers to manually allocated memory. As such, if you want to pass JS strings to C and vice versa, it is necessary to convert between the two formats.
