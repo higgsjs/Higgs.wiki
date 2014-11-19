@@ -1,4 +1,4 @@
-Higgs provides a way to call directly into low-level IR primitives the JIT compiler understands (see source/ir/ops.d)[https://github.com/higgsjs/Higgs/blob/master/source/ir/ops.d]. These are the building blocks from which the [JS runtime library](https://github.com/higgsjs/Higgs/wiki/Libraries-Provided-by-Higgs#runtime-library) is built.
+Higgs provides a way to call directly into low-level IR primitives the JIT compiler understands (see [source/ir/ops.d](https://github.com/higgsjs/Higgs/blob/master/source/ir/ops.d)). These are the building blocks from which the [JS runtime library](https://github.com/higgsjs/Higgs/wiki/Libraries-Provided-by-Higgs#runtime-library) is built.
 
 Word/type manipulation primitives
 
