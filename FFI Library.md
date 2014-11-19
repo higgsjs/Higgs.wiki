@@ -27,7 +27,7 @@ ffi.c.cdef(`
 `);
 
 // To instantiate a struct of a given type
-//???
+var myStruct = ??? // FIXME
 
 // All structs allocated by Higgs are allocated with C malloc
 // You can get the pointer to a struct instance as follows:
