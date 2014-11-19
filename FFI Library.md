@@ -33,5 +33,5 @@ ffi.c.cdef(`
 var ptr = myStruct.ptr;
 
 // To get the size of a struct type instance
-ffi.c.ctypes['struct MyStruct'];
+var size = ffi.c.ctypes['struct MyStruct'];
 ``
