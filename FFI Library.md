@@ -56,6 +56,4 @@ var cStr = ffi.cstr('foo');
 
 // This converts a C string into a JS string
 var jsStr = ffi.string(cStr);
-
-// This is also a valid way to produce a JS string
-var jsStr = cStr.toString();
+```
