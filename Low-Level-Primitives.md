@@ -10,9 +10,9 @@ Word/type manipulation primitives
 
 Type tag test
 
- - $ir_is_i32
- - $ir_is_i64
- - $ir_is_f64
+ - $ir_is_int32
+ - $ir_is_int64
+ - $ir_is_float64
  - $ir_is_refptr
  - $ir_is_rawptr
  - $ir_is_const
