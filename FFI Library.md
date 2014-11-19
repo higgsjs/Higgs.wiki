@@ -3,12 +3,14 @@ The FFI library ([lib/ffi.js](https://github.com/maximecb/Higgs/blob/master/sour
 This tutorial demonstrates basic usage:
 http://tach4n.wordpress.com/2013/09/19/higgs-ffi-calling-c-from-js/
 
-For examples of libraries interfaced using the FFI, see:
+For examples of real-world libraries interfaced using the FFI, see:
 
 * [stdio](https://github.com/maximecb/Higgs/wiki/STDIO-Library) (C stdio)
 * [stdlib](https://github.com/maximecb/Higgs/wiki/STDLIB-Library) (C stdlib)
 * [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory traversal)
 * [x11](https://github.com/maximecb/Higgs/blob/master/source/lib/x11.js) (X windows library)
+
+For simple usage examples, you may also look at the [FFI library tests](https://github.com/maximecb/Higgs/blob/master/source/tests/08-lib/ffi.js)
 
 ## Interfacing with C Structs
 
