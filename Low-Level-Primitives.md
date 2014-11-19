@@ -6,11 +6,16 @@ Word/type manipulation primitives
  - $ir_get_word
  - $ir_get_type
 
-Type tag test
+Type tag tests
 
  - $ir_is_int32
  - $ir_is_int64
  - $ir_is_float64
+ - $ir_is_string
+ - $ir_is_rope
+ - $ir_is_object
+ - $ir_is_array
+ - $ir_is_closure
  - $ir_is_refptr
  - $ir_is_rawptr
  - $ir_is_const
