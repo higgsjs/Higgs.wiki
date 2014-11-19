@@ -207,38 +207,10 @@ Get the value of a link table entry
 
  - $ir_get_link
 
-Create a map object associated with this instruction
-
- - $ir_make_map
-
-Get the number of properties to allocate for objects with a given map
-
- - $ir_map_num_props
-
-Get the index for a given property name in a given map
-
- - $ir_map_prop_idx
-
-Get the name for a given property index in a given map
-
- - $ir_map_prop_name
-
-Compute the hash code for a string and
-try to find the string in the string table
+Compute the hash code for a string and try to find the string in the string table
 
  - $ir_get_str
 
-GET_GLOBAL \<propName\>
-Note: hidden parameter is a cached global property index
-
- - $ir_get_global
-
-SET_GLOBAL \<propName\> \<value\>
-Note: hidden parameter is a cached global property index
-
- - $ir_set_global
-
-\<dstLocal\> = NEW_CLOS \<funExpr\>
 Create a new closure from a function's AST node
 
  - $ir_new_clos
@@ -287,6 +259,6 @@ Lookup symbol in shared lib
 
  - $ir_get_sym
 
-Call function in shared lib
+Call C function in shared lib
 
  - $ir_call_ffi
