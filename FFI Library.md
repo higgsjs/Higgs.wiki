@@ -39,4 +39,4 @@ var ptr = myStruct.ptr;
 
 // To get the size of a struct type instance
 var size = ffi.c.ctypes['struct MyStruct'];
-``
+```
