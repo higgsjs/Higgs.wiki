@@ -10,7 +10,7 @@ For examples of libraries interfaced using the FFI, see:
 * [dir](https://github.com/maximecb/Higgs/blob/master/source/lib/dir.js) (directory traversal)
 * [x11](https://github.com/maximecb/Higgs/blob/master/source/lib/x11.js) (X windows library)
 
-## Interfacing with Structs
+## Interfacing with C Structs
 
 ```js
 var ffi = import('lib/ffi');
