@@ -8,4 +8,4 @@ Basic block versioning is a technique used by the Higgs backend to specialize co
 
 ### Why the name Higgs?
 
-Higgs is the successor to another compiler I had named Tachyon. I decided to follow the particle theme and go with Higgs, like the Higgs boson. It sounded cool enough.
+Higgs is the successor to another compiler I had named [Tachyon](https://github.com/Tachyon-Team/Tachyon). I decided to follow the particle theme and go with Higgs, like the Higgs boson. It sounded cool enough.
