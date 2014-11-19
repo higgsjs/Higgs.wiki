@@ -136,39 +136,22 @@ This instruction is used for conditional inlining
 
  - $ir_if_eq_fun
 
-\<dstLocal\> = CALL \<closLocal\> \<thisArg\> ...
-Makes the execution go to the callee entry
-Sets the frame pointer to the new frame's base
-Pushes the return address word
+Implements JS function calls. Makes the execution go to the callee entry. Pushes arguments and a return address on the stack.
 
- - $ir_callOpInfo.CALL
+ - $ir_call
 
-\<dstLocal\> = CALL_NEW \<closLocal\> ...
-Implements the JavaScript new operator.
-Creates the this object
-Makes the execution go to the callee entry
-Sets the frame pointer to the new frame's base
-Pushes the return address word
-
- - $ir_call_new
-
-\<dstLocal\> = CALL_APPLY \<closArg\> \<thisArg\> \<argTable\> \<numArgs\>
-Call with an array of arguments
+Call with an array of arguments (used by Function.prototype.apply)
 
  - $ir_call_apply
 
-\<dstLocal\> = CALL_PRIM \<primName\> \<primFun\> ...
-Call a primitive function by name
-Note: the second argument is a cached function reference
+Call a primitive function by name (note: the second argument is a cached function reference)
 
  - $ir_call_prim
 
-RET \<retLocal\>
 Pops the callee frame (size known by context)
 
  - $ir_ret
 
-THROW \<excLocal\>
 Throws an exception, unwinds the stack
 
  - $ir_throw
