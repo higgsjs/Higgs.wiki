@@ -18,4 +18,3 @@ Higgs is a JIT compiler for JavaScript targetting x86-64 platforms.
  - Info Page:  http://pointersgonewild.wordpress.com/higgs/
  - Blog Posts: http://pointersgonewild.wordpress.com/category/higgs/
  - IRC:        [#higgsjs](http://webchat.freenode.net/?channels=higgsjs) on [freenode](http://freenode.net/)
- - Reddit:     [r/higgsjs](http://www.reddit.com/r/higgsjs/)
